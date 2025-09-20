@@ -4,7 +4,7 @@ Bu loyiha **PyQt5** va **MySQL** asosida yozilgan bo‘lib, foydalanuvchilarga m
 
 ## ✨ Imkoniyatlar
 
-- 🔍 Mahsulotlarni qidirish  
+- 🔍 ahsulotlarni qidirish  
 - 📂 Kategoriya bo‘yicha filterlash  
 - ➕ Yangi mahsulot qo‘shish  
 - ✏️ Ma’lumotlarni tahrirlash  
